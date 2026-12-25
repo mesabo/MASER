@@ -16,7 +16,7 @@ images, video, audio and time series.
 |---|---|---|---|---|
 | [**MASER-LM**](projects/maser-lm/) | The MASER language model: exact, constant-memory generation (412M, 627M, 1.5B) | coming soon | coming soon | 412M done, larger scales training |
 | [**MASER-125M**](projects/maser-125m/) | A small open LLM trained from scratch on 50B public tokens | coming soon | coming soon | starting |
-| [**MASER for other modalities**](projects/maser-modalities/) | Bytes, books, images, video, audio | coming soon | coming soon | results below, audio training |
+| [**MASER for other modalities**](projects/maser-modalities/) | Bytes, books, images, video, audio | coming soon | coming soon | results below |
 | [**MASER-TS**](projects/maser-ts/) | Time-series foundation model with constant memory and long context | coming soon | coming soon | in progress |
 | [**MASER-converted**](projects/maser-converted/) | Existing open LLMs converted to MASER | - | coming soon (Hugging Face) | in progress |
 

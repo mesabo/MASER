@@ -22,7 +22,7 @@ compared with PHOTON (a hierarchical baseline) at the same size, data and traini
 | Moving MNIST (video) | bits/token | **0.510** | 0.523 | **4.9 MiB** | 267 MiB at 100 frames |
 | CIFAR-10 (images) | bits/dim | **3.481** | 3.503 | **51.6 MiB** | 126.7 MiB |
 | ImageNet 32x32 (images) | bits/dim | 2.956 | **2.954** | **51.6 MiB** | 126.7 MiB |
-| LibriSpeech (audio) | - | coming soon | | | |
+| LibriSpeech (audio codec) | bits/second | **1,473** | 1,528 | **3.2 MiB** | 94.6 MiB at 2 min |
 
 ### Long context
 
