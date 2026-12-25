@@ -7,17 +7,17 @@ its output is exact (no approximation at decoding time). The same design works f
 images, video, audio and time series.
 
 > **Status (December 2026).** This repository collects the MASER projects: results, figures, papers
-> and releases. Papers, weights and an inference package are **coming soon**. Training code is not
-> released.
+> and releases. The MASER-LM paper will appear on arXiv soon. Weights and an inference package are
+> **coming soon**. Training code is not released.
 
 ## Projects
 
 | Project | What it is | Paper | Weights | Status |
 |---|---|---|---|---|
-| [**MASER-LM**](projects/maser-lm/) | The MASER language model: exact, constant-memory generation (412M, 627M, 1.5B) | coming soon | coming soon | 412M done, larger scales training |
-| [**MASER-125M**](projects/maser-125m/) | A small open LLM trained from scratch on 50B public tokens | coming soon | coming soon | starting |
-| [**MASER for other modalities**](projects/maser-modalities/) | Bytes, books, images, video, audio | coming soon | coming soon | results below |
-| [**MASER-TS**](projects/maser-ts/) | Time-series foundation model with constant memory and long context | coming soon | coming soon | in progress |
+| [**MASER-LM**](projects/maser-lm/) | The MASER language model: exact, constant-memory generation (412M, 627M, 1.5B) | arXiv soon | coming soon | 412M and 627M done, 1.5B training |
+| [**MASER-125M**](projects/maser-125m/) | A small open LLM trained from scratch on 50B public tokens | coming soon | coming soon | training |
+| [**MASER for other modalities**](projects/maser-modalities/) | Bytes, books, images, video, audio | coming soon | coming soon | results available |
+| [**MASER-TS**](projects/maser-ts/) | Time-series foundation model with constant memory and long context | coming soon | coming soon | zero-shot models training |
 | [**MASER-converted**](projects/maser-converted/) | Existing open LLMs converted to MASER | - | coming soon (Hugging Face) | in progress |
 
 ## Why constant memory matters
@@ -40,8 +40,9 @@ MASER keeps a fixed-size state instead.
 | Project | Result |
 |---|---|
 | MASER-LM | Val CE 3.355 vs 3.415 for a Transformer at equal training compute, with 8.5 MiB vs 768 MiB of cache at 8K |
-| Modalities | Better or equal to the hierarchical baseline on enwik8, PG19, CIFAR-10, ImageNet 32x32 and Moving MNIST, with 2.5x to 54x less memory |
-| Long context | Quality stays flat from 8K to 32K tokens of context (PG19: 1.460 bits/byte at 8K, 16K and 32K) |
+| Modalities | Better or equal to the hierarchical baseline on enwik8, PG19, LibriSpeech audio, CIFAR-10, ImageNet 32x32 and Moving MNIST, with 2.5x to 54x less memory |
+| Long context | Quality stays flat from 8K to 32K tokens of context (PG19: 1.460 bits/byte at 8K, 16K and 32K; audio: same NLL at 8K, 16K and 32K) |
+| Scaling | MASER 627M: WikiText ppl 49.5, SciQ 71.5% zero-shot |
 
 ## FAQ
 

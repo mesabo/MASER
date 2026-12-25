@@ -17,7 +17,8 @@ published results of existing time-series foundation models.
 
 ## Status
 
-In progress. Results coming soon.
+Zero-shot models (100M and 300M parameters) are training on a 10B-token public pretraining corpus
+that excludes every evaluation dataset. Results coming soon.
 
 ## Citation
 

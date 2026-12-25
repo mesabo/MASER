@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Paper | coming soon |
+| Paper | arXiv soon |
 | Weights | coming soon |
 | Inference package | coming soon |
 | Training code | not released |
@@ -47,8 +47,18 @@ The speed stays flat with length because the state does not grow.
 | Model | Params | Training tokens | Status |
 |---|---|---|---|
 | MASER | 412M | 2B | done |
-| MASER | 627M | 4B | training |
+| MASER | 627M | 4B | done: val CE 3.206 |
 | MASER | 1.5B | 8B | training |
+
+### MASER 627M, zero-shot downstream
+
+| Model | WikiText ppl (lower is better) | HellaSwag | SciQ | ARC-Easy |
+|---|---|---|---|---|
+| **MASER 627M** | **49.5** | 28.0 | 71.5 | 48.8 |
+| PHOTON 350M, 2K context | 105.2 | 27.3 | 59.8 | 43.6 |
+| Transformer 350M, 2K context (2.4x the compute per token) | 38.4 | 28.9 | 72.0 | 50.1 |
+
+Accuracy in %, higher is better. Model sizes differ: a scaling point, not a head-to-head comparison.
 
 ## Citation
 

@@ -24,7 +24,7 @@ same memory footprint for a short prompt or a very long session.
 
 ## Status
 
-Data prepared (50B training tokens). Training starts in late December 2026. Evaluation on standard
+Training (50B tokens), expected to finish at the end of December 2026. Evaluation on standard
 benchmarks (HellaSwag, ARC, PIQA, WikiText, long-context) will follow.
 
 ## Citation
